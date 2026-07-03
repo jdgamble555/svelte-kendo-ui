@@ -1,2 +1,91 @@
 [2m8:31:46 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mTypeError[22m: Failed to fetch dynamically imported module: http://localhost:5173/node_modules/.vite/deps/@progress_kendo-ui_kendo__all__js.js?v=24e6dbbe
 [39m
+
+[1;31m[500] GET /[0m
+ReferenceError: resolve is not defined
+    at eval (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:25:55)
+    at Renderer.child (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1379:18)
+    at Renderer.component (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1452:22)
+    at _layout (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:14:13)
+    at eval (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:67:6)
+    at Renderer.child (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1379:18)
+    at Renderer.component (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1452:22)
+    at Root (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:14:13)
+    at #open_render (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1780:4)
+    at #render (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1676:42)
+
+[1;31m[500] GET /[0m
+ReferenceError: resolve is not defined
+    at eval (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:25:55)
+    at Renderer.child (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1379:18)
+    at Renderer.component (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1452:22)
+    at _layout (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:14:13)
+    at eval (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:67:6)
+    at Renderer.child (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1379:18)
+    at Renderer.component (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1452:22)
+    at Root (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:14:13)
+    at #open_render (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1780:4)
+    at #render (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1676:42)
+
+[1;31m[404] GET /favicon.ico[0m
+
+[1;31m[500] GET /favicon.ico[0m
+ReferenceError: resolve is not defined
+    at eval (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:25:55)
+    at Renderer.child (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1379:18)
+    at Renderer.component (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1452:22)
+    at _layout (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:14:13)
+    at eval (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:67:6)
+    at Renderer.child (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1379:18)
+    at Renderer.component (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1452:22)
+    at Root (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:14:13)
+    at #open_render (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1780:4)
+    at #render (eval at runInlinedModule (file:///C:/web%20projects/svelte-kendo-ui/node_modules/vite/dist/node/module-runner.js:1006:9), <anonymous>:1676:42)
+[2m10:59:58 AM[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mThe next HMR update will cause the page to reload
+[2m10:59:58 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: Not found: /custom
+    at navigate (http://localhost:5173/node_modules/@sveltejs/kit/src/runtime/client/client.js?v=63d880c4:1793:24)
+    at async HTMLHtmlElement.<anonymous> (http://localhost:5173/node_modules/@sveltejs/kit/src/runtime/client/client.js?v=63d880c4:2813:3)
+
+[1;31m[404] GET /custom[0m
+[2m11:00:15 AM[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mThe next HMR update will cause the page to reload
+[2m11:00:15 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22mError: Not found: /custom
+    at navigate (http://localhost:5173/node_modules/@sveltejs/kit/src/runtime/client/client.js?v=63d880c4:1793:24)
+    at async HTMLHtmlElement.<anonymous> (http://localhost:5173/node_modules/@sveltejs/kit/src/runtime/client/client.js?v=63d880c4:2813:3)
+
+[1;31m[404] GET /custom[0m
+[2m12:42:17 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: date(...).getMonth is not a function
+
+	in <unknown>
+	in Button.svelte
+	in Calendar.svelte
+	in Popup.svelte
+	in DatePicker.svelte
+	in GridFilterCell.svelte
+	in Grid.svelte
+	in +page.svelte
+	in +layout.svelte
+	in root.svelte
+	in undefined
+
+[39m > src/lib/kendo-ui/Calendar/Calendar.svelte:64:23
+    62 |  	<div class="k-calendar-header k-hstack">
+    63 |  		<Button fillMode={ButtonOptions.FillMode.Flat} class="k-calendar-title k-title"
+    64 |  			>{utils.MONTHS[date.getMonth()]} {date.getFullYear()}</Button
+       |                         ^
+    65 |  		>
+    66 |  		<span class="k-spacer"></span>
+ > update_reaction node_modules/svelte/src/internal/client/runtime.js:256:15
+ > execute_derived node_modules/svelte/src/internal/client/reactivity/deriveds.js:369:11
+ > update_derived node_modules/svelte/src/internal/client/reactivity/deriveds.js:393:13
+ > get node_modules/svelte/src/internal/client/runtime.js:679:3
+ > node_modules/svelte/src/internal/client/reactivity/effects.js:391:16
+ > update_reaction node_modules/svelte/src/internal/client/runtime.js:256:15
+ > update_effect node_modules/svelte/src/internal/client/runtime.js:465:17
+ > create_effect node_modules/svelte/src/internal/client/reactivity/effects.js:137:3
+
+[2m12:49:34 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mTypeError[22m: Failed to fetch dynamically imported module: http://localhost:5173/node_modules/.vite/deps/jquery.js?v=c04dafb2
+[39m
+[2m12:49:38 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mTypeError[22m: Failed to fetch dynamically imported module: http://localhost:5173/node_modules/.vite/deps/jquery.js?v=c04dafb2
+[39m
+[2m2:39:40 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled rejection] [1mTypeError[22m: Failed to fetch dynamically imported module: http://localhost:5173/node_modules/.vite/deps/jquery.js?v=c04dafb2
+[39m

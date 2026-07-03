@@ -19,7 +19,10 @@
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@playwright/test": "^1.60.0",
+		"@progress/kendo-data-query": "^1.7.4",
+		"@progress/kendo-date-math": "^1.5.17",
 		"@progress/kendo-licensing": "^1.11.2",
+		"@progress/kendo-popup-common": "^1.9.5",
 		"@sveltejs/adapter-auto": "^7.0.1",
 		"@sveltejs/kit": "^2.63.0",
 		"@sveltejs/vite-plugin-svelte": "^7.1.2",

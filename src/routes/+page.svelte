@@ -66,7 +66,7 @@
 	});
 </script>
 
-<main class="flex min-h-screen items-center justify-center bg-gray-100 p-6">
+<main class="flex items-center justify-center p-6">
 	<section class="w-full max-w-5xl overflow-hidden rounded-lg border border-gray-200 bg-white shadow-sm">
 		{#if isGridLoading}
 			<ProductGridSkeleton />
